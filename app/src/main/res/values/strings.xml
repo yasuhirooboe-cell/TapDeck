@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">TapDeck</string>
+    <string name="hce_service_desc">TapDeck NFC カードエミュレーション</string>
+    <string name="hce_aid_group_desc">NDEF Type 4 およびカスタム ISO-DEP</string>
+
+    <!-- Navigation -->
+    <string name="nav_wallet">ウォレット</string>
+    <string name="nav_scan">スキャン/作成</string>
+    <string name="nav_shizuku">Shizuku・診断</string>
+
+    <!-- Wallet -->
+    <string name="wallet_title">TapDeck ウォレット</string>
+    <string name="wallet_subtitle">非Root NFCカード管理・エミュレーション</string>
+    <string name="wallet_active_badge">アクティブ発信中</string>
+    <string name="wallet_standby_badge">待機カード</string>
+    <string name="wallet_tap_to_activate">タップしてこのカードに切替</string>
+    <string name="wallet_empty_title">保存されたNFCカードがありません</string>
+    <string name="wallet_empty_desc">下の「スキャン/作成」から物理NFCタグを読み取るか、NDEF / カスタムUIDカードを作成してください。</string>
+    <string name="wallet_add_card">カードを追加</string>
+    <string name="wallet_search_hint">カード名やUIDで検索</string>
+
+    <!-- Filters -->
+    <string name="filter_all">すべて</string>
+    <string name="filter_hce">標準HCE</string>
+    <string name="filter_shizuku">Shizuku UID</string>
+
+    <!-- Scan / Create -->
+    <string name="scan_title">NFCスキャン &amp; カード作成</string>
+    <string name="scan_ready_title">NFCタグを端末背面にかざしてください</string>
+    <string name="scan_ready_desc">UID、対応規格、ATQA/SAK、NDEFレコードを自動解析します</string>
+    <string name="scan_nfc_disabled">端末のNFC設定がオフになっています</string>
+    <string name="scan_nfc_unsupported">この端末はNFCハードウェア非搭載です（手動作成のみ利用可能）</string>
+    <string name="scan_open_settings">NFC設定を開く</string>
+
+    <!-- Shizuku & Diagnostics -->
+    <string name="shizuku_title">Shizuku連携 &amp; 環境診断</string>
+    <string name="shizuku_grant_perm">Shizukuで権限付与</string>
+    <string name="shizuku_request_auth">Shizuku接続を許可</string>
+    <string name="shizuku_apply_uid">固定UIDモードを適用</string>
+    <string name="shizuku_clear_uid">固定UIDを解除</string>
+    <string name="apdu_log_title">リアルタイム APDU 通信ログ</string>
+    <string name="apdu_log_clear">ログをクリア</string>
+    <string name="apdu_log_empty">リーダー端末からの通信待機中。アクティブカードを選択した状態でNFCリーダーにかざすとAPDUやり取りが表示されます。</string>
+
+    <!-- Actions -->
+    <string name="action_save">保存する</string>
+    <string name="action_delete">削除</string>
+    <string name="action_close">閉じる</string>
+    <string name="action_copy_uid">UIDをコピー</string>
+</resources>

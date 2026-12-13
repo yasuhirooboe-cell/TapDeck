@@ -1,0 +1,6 @@
+{
+  "name": "TapDeck",
+  "description": "Non-root NFC tag reader and wallet-style HCE & Shizuku UID emulator",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
